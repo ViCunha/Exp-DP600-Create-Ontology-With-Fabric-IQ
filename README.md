@@ -1,4 +1,4 @@
-# Create an Ontology with Fabric IQ
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/782a82bd-0f76-4bca-b5f1-14668f578a98" /># Create an Ontology with Fabric IQ
 
 ## Introduction
 
@@ -558,9 +558,9 @@ Defines property mappings between entities.
 
 Maps hospitals to their departments.
 
-- [ ] Select relationship `contains`.
-- [ ] Disable **Use mapping table**.
-- [ ] Map:
+- [X] Select relationship `contains`.
+- [X] Disable **Use mapping table**.
+- [X] Map:
   
 ```text
 Hospital.HospitalId
@@ -568,7 +568,11 @@ Hospital.HospitalId
 Department.HospitalId
 ```
 
-- [ ] Save the relationship.
+- [X] Save the relationship.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a1fa9a07-4dbc-4424-afed-9d44bcab280d" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/43b01f62-10a6-4ebe-880f-789238ad406f" />
 
 #### Sub-Activity: Configure Remaining Relationships
 
@@ -583,10 +587,10 @@ Configure the following mappings:
 
 For each relationship:
 
-- [ ] Open the relationship configuration.
-- [ ] Leave **Use mapping table** disabled.
-- [ ] Configure the property pair.
-- [ ] Save the relationship.
+- [X] Open the relationship configuration.
+- [X] Leave **Use mapping table** disabled.
+- [X] Configure the property pair.
+- [X] Save the relationship.
 
 ---
 
@@ -596,13 +600,13 @@ Confirms successful ontology creation and configuration.
 
 #### Sub-Activity: Verify Entities
 
-- [ ] Open Room instances.
-- [ ] Verify 10 room records exist.
-- [ ] Verify room `ICU-302`.
-- [ ] Verify:
-  - [ ] RoomId = 2
-  - [ ] DepartmentId = 1
-  - [ ] RoomType = Critical Care
+- [X] Open Room instances.
+- [X] Verify 10 room records exist.
+- [X] Verify room `ICU-302`.
+- [X] Verify:
+  - [X] RoomId = 2
+  - [X] DepartmentId = 1
+  - [X] RoomType = Critical Care
 
 Expected entities:
 
@@ -614,22 +618,30 @@ Expected entities:
 | Patient | 5 |
 | VitalSignEquipment | 5 |
 
+<img width="1914" height="1068" alt="image" src="https://github.com/user-attachments/assets/7017b2d7-d89a-40ec-bb2b-f110993f952f" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/14cc970d-ec97-4e9a-a0a0-e20eb23a8418" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1d4d2230-fa53-4070-85bb-1b46adc11aef" />
+
 #### Sub-Activity: Verify Time-Series Configuration
 
-- [ ] Open VitalSignEquipment configuration.
-- [ ] Verify `EquipmentId` remains the entity key.
-- [ ] Verify `RoomId` binding.
-- [ ] Verify time-series bindings:
-  - [ ] ReadingId
-  - [ ] HeartRate
-  - [ ] OxygenSaturation
-  - [ ] RespiratoryRate
+- [X] Open VitalSignEquipment configuration.
+- [X] Verify `EquipmentId` remains the entity key.
+- [X] Verify `RoomId` binding.
+- [X] Verify time-series bindings:
+  - [X] ReadingId
+  - [X] HeartRate
+  - [X] OxygenSaturation
+  - [X] RespiratoryRate
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d6701b83-b3a0-482d-859e-c213d0c58820" />
 
 #### Sub-Activity: Verify Relationships
 
-- [ ] Verify all relationship types exist.
-- [ ] Reopen each relationship.
-- [ ] Confirm configured property pairs.
+- [X] Verify all relationship types exist.
+- [X] Reopen each relationship.
+- [X] Confirm configured property pairs.
 
 ### Expected Result
 
@@ -642,6 +654,8 @@ A complete healthcare ontology containing:
 - Configured keys
 - Bound entity properties
 - Working relationship mappings
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/580ab0cc-416f-4149-853c-b4bd333e2839" />
 
 ---
 
