@@ -122,13 +122,16 @@ Creates the Fabric workspace used throughout the lab.
 - [X] Open the Microsoft Fabric home page.
 - [X] Sign in with Fabric credentials.
 - [X] Select **Workspaces**.
-- [ ] Create a new workspace.
-- [ ] Under **Advanced**, select a Fabric capacity or **Fabric Trial**.
-- [ ] Select **Apply**.
-- [ ] Verify that the workspace is created and empty.
+- [X] Create a new workspace.
+- [X] Under **Advanced**, select a Fabric capacity or **Fabric Trial**.
+- [X] Select **Apply**.
+- [X] Verify that the workspace is created and empty.
 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c1868b1a-37e0-4937-a8f2-c0571c6a261a" />
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d8b0e2e8-e274-4891-979d-c26ab34a7a7b" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/0a8d996b-bc5f-4c7b-af32-bafe8279f50e" />
 
 ---
 
@@ -138,17 +141,23 @@ Creates the primary storage location for static healthcare data.
 
 #### Sub-Activity: Create the Lakehouse
 
-- [ ] Select **+ New item** > **Lakehouse**.
-- [ ] Name the lakehouse `LamnaHealthcareLH`.
-- [ ] Leave **Lakehouse schemas** enabled.
-- [ ] Select **Create**.
+- [X] Select **+ New item** > **Lakehouse**.
+- [X] Name the lakehouse `LamnaHealthcareLH`.
+- [X] Leave **Lakehouse schemas** enabled.
+- [X] Select **Create**.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7d31f671-a0cb-43dc-9f6c-9766d27bbfc7" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e742ebf3-4267-4335-82dd-f83c60076dcd" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/112e0b88-7195-4b0c-8e05-19047aed8430" />
 
 #### Sub-Activity: Download Sample Data
 
 Downloads source files used by the ontology.
 
-- [ ] Download **sample-data.zip**.
-- [ ] Extract the contents locally.
+- [X] Download **sample-data.zip**.
+- [X] Extract the contents locally.
 
 Available files:
 
@@ -168,15 +177,21 @@ Available files:
 
 Loads source files into the Lakehouse.
 
-- [ ] Select **Get data** > **Upload files**.
-- [ ] Upload:
-  - [ ] Hospitals.csv
-  - [ ] Departments.csv
-  - [ ] Rooms.csv
-  - [ ] Patients.csv
-  - [ ] VitalSignEquipment.csv
-- [ ] Select **Upload**.
-- [ ] Wait until all uploads complete.
+- [X] Select **Get data** > **Upload files**.
+- [X] Upload:
+  - [X] Hospitals.csv
+  - [X] Departments.csv
+  - [X] Rooms.csv
+  - [X] Patients.csv
+  - [X] VitalSignEquipment.csv
+- [X] Select **Upload**.
+- [X] Wait until all uploads complete.
+
+<img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/8a5f17ae-bef3-4a0e-ad1c-38012a7f7601" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d48de257-09d4-4fd7-8991-4f34c320861c" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/42f2951a-f393-4176-8b03-b34d15bce387" />
 
 #### Sub-Activity: Convert Files to Tables
 
@@ -184,22 +199,29 @@ Converts uploaded files into Lakehouse tables.
 
 For each uploaded CSV file:
 
-- [ ] Open **Files** in Lakehouse Explorer.
-- [ ] Select the file ellipsis (**...**).
-- [ ] Select **Load to Tables** > **New table**.
-- [ ] Use the file name in lowercase as the table name.
-- [ ] Enable **Use header for column names**.
-- [ ] Keep the separator as comma (` , `).
-- [ ] Select **Load**.
-- [ ] Wait for completion before processing the next file.
+- [X] Open **Files** in Lakehouse Explorer.
+- [X] Select the file ellipsis (**...**).
+- [X] Select **Load to Tables** > **New table**.
+- [X] Use the file name in lowercase as the table name.
+- [X] Enable **Use header for column names**.
+- [X] Keep the separator as comma (` , `).
+- [X] Select **Load**.
+- [X] Wait for completion before processing the next file.
 
 Expected tables:
 
-- [ ] hospitals
-- [ ] departments
-- [ ] rooms
-- [ ] patients
-- [ ] vitalsignequipment
+- [X] hospitals
+- [X] departments
+- [X] rooms
+- [X] patients
+- [X] vitalsignequipment
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8a7576c7-4f77-40da-ae0e-b424938de6bd" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2763af3e-b19b-4788-b563-a1f745209703" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b1c84f04-83bf-46cb-b88c-86d5f0dcd42a" />
+
 
 ---
 
@@ -209,33 +231,52 @@ Creates storage for time-series monitoring data.
 
 #### Sub-Activity: Create the Eventhouse
 
-- [ ] Select **+ New item** > **Eventhouse**.
-- [ ] Name the Eventhouse `LamnaHealthcareEH`.
-- [ ] Select **Create**.
-- [ ] Open the automatically created KQL database.
+- [X] Select **+ New item** > **Eventhouse**.
+- [X] Name the Eventhouse `LamnaHealthcareEH`.
+- [X] Select **Create**.
+- [X] Open the automatically created KQL database.
+
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/afcf2445-5dba-45ce-827a-60667c11ff15" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9de56e2a-e551-4eaf-bb9d-5b381e0855e2" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4651ab69-1669-483e-ad73-4e156dba4482" />
 
 #### Sub-Activity: Load Vital Sign Data
 
 Loads time-series readings into the KQL database.
 
-- [ ] Select **Get data** > **Local file**.
-- [ ] Create a new table named `VitalSignsReadings`.
-- [ ] Upload `VitalSignsReadings.csv`.
-- [ ] Select **Next**.
-- [ ] Verify:
-  - [ ] First row header enabled.
-  - [ ] Six columns detected.
-  - [ ] EquipmentId present.
-  - [ ] Timestamp present.
-- [ ] Select **Finish**.
-- [ ] Wait for ingestion to complete.
-- [ ] Verify the table contains **20 rows**.
+- [X] Select **Get data** > **Local file**.
+- [X] Create a new table named `VitalSignsReadings`.
+- [X] Upload `VitalSignsReadings.csv`.
+- [X] Select **Next**.
+- [X] Verify:
+  - [X] First row header enabled.
+  - [X] Six columns detected.
+  - [X] EquipmentId present.
+  - [X] Timestamp present.
+- [X] Select **Finish**.
+- [X] Wait for ingestion to complete.
+- [X] Verify the table contains **20 rows**.
 
 Expected table:
 
 ```text
 VitalSignsReadings
 ```
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/39d9a7f0-f95e-4cb1-8f66-e9dd1889bd42" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/35ae0758-46ba-41f6-b23d-25c3ee793433" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9ac36916-4b90-4357-999f-61a83c0c77d5" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d00bf96a-ccc5-489b-a733-09de728528df" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/ed98085f-f25b-4d16-99d5-c8365c210548" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2ae83687-a904-4d7d-ba12-291928ae3919" />
 
 ---
 
@@ -245,10 +286,14 @@ Creates the ontology structure.
 
 #### Sub-Activity: Create the Ontology Item
 
-- [ ] Select **+ New item** > **Ontology (preview)**.
-- [ ] Name the ontology `LamnaHealthcareOntology`.
-- [ ] Select **Create**.
-- [ ] Verify the ontology canvas opens.
+- [X] Select **+ New item** > **Ontology (preview)**.
+- [X] Name the ontology `LamnaHealthcareOntology`.
+- [X] Select **Create**.
+- [X] Verify the ontology canvas opens.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/50a11e83-824a-4017-9138-005a1c985571" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/09cb9b9c-13eb-4f7b-af36-25364fe48593" />
 
 ---
 
@@ -275,11 +320,23 @@ Key:
 HospitalId
 ```
 
-- [ ] Create entity type **Hospital**.
-- [ ] Add all properties.
-- [ ] Save properties.
-- [ ] Define entity key as `HospitalId`.
-- [ ] Save changes.
+- [X] Create entity type **Hospital**.
+- [X] Add all properties.
+- [X] Save properties.
+- [X] Define entity key as `HospitalId`.
+- [X] Save changes.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a87ddf79-6c92-400a-a5c7-ebebe497e58e" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2e37d85f-0791-4e09-890a-c7556aa1322c" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c5d54caf-1ce0-4334-b9f3-5e85c26946d0" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c7d6e265-a414-48f2-b8e9-d61bae884410" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/6937af80-3789-45b4-a8a7-1c964db84382" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a06cb277-23c1-41ec-aa47-d80ca4ba7562" />
 
 #### Sub-Activity: Create Remaining Entity Types
 
@@ -300,6 +357,8 @@ Entity Key:
 DepartmentId
 ```
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1b2a8a77-d059-439e-85f5-2bc07ad69070" />
+
 ##### Room
 
 | Property | Type |
@@ -314,6 +373,8 @@ Entity Key:
 ```text
 RoomId
 ```
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/3fa9fa77-e0bd-41f0-abc9-3e6edee17c04" />
 
 ##### Patient
 
@@ -332,6 +393,8 @@ Entity Key:
 PatientId
 ```
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/78b8c530-a13f-4633-b267-059ad7c32427" />
+
 ##### VitalSignEquipment
 
 | Property | Type |
@@ -348,10 +411,14 @@ Entity Key:
 EquipmentId
 ```
 
-- [ ] Create all remaining entity types.
-- [ ] Add their properties.
-- [ ] Define their entity keys.
-- [ ] Verify all five entities exist.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a0bef459-4666-4a2f-ab09-4a9d029dd8dc" />
+
+- [X] Create all remaining entity types.
+- [X] Add their properties.
+- [X] Define their entity keys.
+- [X] Verify all five entities exist.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/39da0672-7b1a-4fa5-9f94-5d70f9e2367c" />
 
 ---
 
@@ -361,11 +428,11 @@ Creates relationships between ontology entities.
 
 #### Sub-Activity: Define Relationships
 
-- [ ] Create relationship `contains` from Hospital to Department.
-- [ ] Create relationship `has` from Department to Room.
-- [ ] Create relationship `assignedTo` from Patient to Room.
-- [ ] Create relationship `monitors` from VitalSignEquipment to Patient.
-- [ ] Create relationship `locatedIn` from VitalSignEquipment to Room.
+- [X] Create relationship `contains` from Hospital to Department.
+- [X] Create relationship `has` from Department to Room.
+- [X] Create relationship `assignedTo` from Patient to Room.
+- [X] Create relationship `monitors` from VitalSignEquipment to Patient.
+- [X] Create relationship `locatedIn` from VitalSignEquipment to Room.
 
 Relationship summary:
 
@@ -377,6 +444,14 @@ Relationship summary:
 | monitors | VitalSignEquipment | Patient |
 | locatedIn | VitalSignEquipment | Room |
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/cdc44b54-0c24-4830-9ede-fa248a7489cd" />
+
+<img width="1916" height="1074" alt="image" src="https://github.com/user-attachments/assets/7b09d2c8-6265-422a-8e93-cb8fd5ba04aa" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/0982b4a1-592e-43b7-b8fb-1226ef59ff66" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/784367ce-65c2-4202-aec2-69a856c09d83" />
+
 ---
 
 ### Activity 7: Bind Entity Types
@@ -387,40 +462,54 @@ Associates ontology entities with physical data sources.
 
 Maps Hospital properties to Lakehouse data.
 
-- [ ] Bind Hospital to `hospitals`.
-- [ ] Verify property mappings.
-- [ ] Save the binding.
+- [X] Bind Hospital to `hospitals`.
+- [X] Verify property mappings.
+- [X] Save the binding.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2fd9f244-7640-41b2-9164-f7163144b939" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/5b5eb336-d320-4384-a2c1-f59eb78dbfac" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/481f831a-33d6-4ca4-87c8-60bc4041d61e" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f7ad0290-7967-4cd9-a8d4-3b3e0b657dd3" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/aabdf846-4257-413e-ae1d-fd69315c20fb" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/365c3178-d1f7-4097-87a6-63b3935a8e9d" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2d40a77a-d311-497a-afbc-a52fc1d1a5bc" />
 
 #### Sub-Activity: Bind Department
 
-- [ ] Bind Department to `departments`.
-- [ ] Verify mappings.
-- [ ] Save.
+- [X] Bind Department to `departments`.
+- [X] Verify mappings.
+- [X] Save.
 
 #### Sub-Activity: Bind Room
 
-- [ ] Bind Room to `rooms`.
-- [ ] Verify mappings.
-- [ ] Save.
+- [X] Bind Room to `rooms`.
+- [X] Verify mappings.
+- [X] Save.
 
 #### Sub-Activity: Bind Patient
 
-- [ ] Bind Patient to `patients`.
-- [ ] Verify mappings.
-- [ ] Save.
+- [X] Bind Patient to `patients`.
+- [X] Verify mappings.
+- [X] Save.
 
 #### Sub-Activity: Bind Static VitalSignEquipment Data
 
 Binds equipment reference information.
 
-- [ ] Bind VitalSignEquipment to `vitalsignequipment`.
-- [ ] Verify:
-  - [ ] EquipmentId
-  - [ ] PatientId
-  - [ ] RoomId
-  - [ ] EquipmentType
-  - [ ] MonitoringStartDate
-- [ ] Save the binding.
+- [X] Bind VitalSignEquipment to `vitalsignequipment`.
+- [X] Verify:
+  - [X] EquipmentId
+  - [X] PatientId
+  - [X] RoomId
+  - [X] EquipmentType
+  - [X] MonitoringStartDate
+- [X] Save the binding.
 
 #### Sub-Activity: Bind Time-Series Data
 
@@ -441,15 +530,23 @@ Time-series properties:
 | OxygenSaturation | Timeseries<Integer> |
 | RespiratoryRate | Timeseries<Integer> |
 
-- [ ] Add the Eventhouse source.
-- [ ] Select `VitalSignsReadings`.
-- [ ] Configure EquipmentId relationship mapping.
-- [ ] Verify all time-series properties.
-- [ ] Set Timestamp as the time-series column.
-- [ ] Save the configuration.
+- [X] Add the Eventhouse source.
+- [X] Select `VitalSignsReadings`.
+- [X] Configure EquipmentId relationship mapping.
+- [X] Verify all time-series properties.
+- [X] Set Timestamp as the time-series column.
+- [X] Save the configuration.
 
 > [!IMPORTANT]
 > Keep the original `EquipmentId` entity key bound to the primary source. Do not create duplicate key properties.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7dd43391-b39a-4b60-9ff0-b69dbc2c5fa4" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2c94c5ac-0900-4f7f-91c6-945a6f08b5c4" />
+
+<img width="1919" height="1073" alt="image" src="https://github.com/user-attachments/assets/64ebd30a-2451-427b-a52b-45edcdcba2d5" />
+
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/3408811b-7805-443c-8929-bf2abd86f529" />
 
 ---
 
